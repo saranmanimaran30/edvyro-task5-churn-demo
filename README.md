@@ -1,6 +1,6 @@
 # PageLeaf Churn Risk Predictor — Deployed Demo (Task 5)
 
-**Live Demo Link:** _Deploying to Streamlit Community Cloud (link will be added here)_
+**Live Demo Link:** https://edvyro-task5-churn-demo-dsek2iczknafdf2fms9ms.streamlit.app
 
 ⚠️ *Note: This demo uses fictional subscription data for educational prototyping only and is not intended for real business decisions.*
 
