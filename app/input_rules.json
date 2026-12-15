@@ -1,0 +1,53 @@
+{
+  "numeric_ranges_seen_in_data": {
+    "monthly_fee_inr": [
+      149.0,
+      399.0
+    ],
+    "tenure_months": [
+      1.0,
+      48.0
+    ],
+    "books_read_last_30d": [
+      0.0,
+      10.0
+    ],
+    "avg_session_min": [
+      1.0,
+      43.7
+    ],
+    "support_tickets_90d": [
+      0.0,
+      4.0
+    ],
+    "app_rating": [
+      1.0,
+      5.0
+    ],
+    "days_since_last_login": [
+      0.0,
+      51.0
+    ]
+  },
+  "allowed_values": {
+    "region": [
+      "East",
+      "North",
+      "South",
+      "West"
+    ],
+    "plan": [
+      "Basic",
+      "Premium",
+      "Standard"
+    ],
+    "autopay": [
+      "no",
+      "yes"
+    ],
+    "discount_used": [
+      "no",
+      "yes"
+    ]
+  }
+}
